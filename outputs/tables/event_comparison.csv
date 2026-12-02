@@ -1,0 +1,5 @@
+,d2y_bp_mean,d2y_bp_count,d10y_bp_mean,d10y_bp_count,spy_day_pct_mean,spy_day_pct_count,spy_next5_pct_mean,spy_next5_pct_count
+dovish,1.2857,7.0000,-4.4286,7.0000,-0.3619,7.0000,-0.4303,7.0000
+hawkish,1.1429,7.0000,-0.4286,7.0000,1.0502,7.0000,-0.3557,7.0000
+no change,-1.4857,105.0000,-1.2762,105.0000,0.1321,105.0000,0.1438,105.0000
+p-value: hawkish vs rest,0.1927,,0.5408,,0.0664,,0.4907,

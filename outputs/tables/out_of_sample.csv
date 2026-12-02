@@ -1,0 +1,13 @@
+outcome,model,n_train,n_test,rmse,mae
+2-year yield change (bp),0 historical mean,79,40,9.1940,6.9858
+2-year yield change (bp),1 controls,79,40,8.6679,6.7012
+2-year yield change (bp),2 + dictionary,79,40,8.5946,6.6720
+2-year yield change (bp),3 + LLM,79,40,8.5826,6.6780
+10-year yield change (bp),0 historical mean,79,40,6.4246,5.0658
+10-year yield change (bp),1 controls,79,40,6.1293,4.5869
+10-year yield change (bp),2 + dictionary,79,40,5.9494,4.5184
+10-year yield change (bp),3 + LLM,79,40,6.0557,4.8613
+SPY meeting-day return (%),0 historical mean,79,40,1.3158,1.0142
+SPY meeting-day return (%),1 controls,79,40,1.4411,1.0373
+SPY meeting-day return (%),2 + dictionary,79,40,1.4368,1.0226
+SPY meeting-day return (%),3 + LLM,79,40,1.3626,1.0230

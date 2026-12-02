@@ -1,0 +1,13 @@
+comparison,n,exact_match,within_1,correlation,mean_difference
+v1 vs pat,20,0.1000,0.6500,-0.1419,0.3500
+v1_run2 vs pat,20,0.1000,0.6500,-0.1419,0.3500
+v2 vs pat,20,0.4000,0.5000,-0.1659,0.9500
+v1 vs shan,19,0.3158,0.7368,-0.2206,0.4737
+v1_run2 vs shan,19,0.3158,0.7368,-0.2206,0.4737
+v2 vs shan,19,0.2105,0.6316,-0.1205,1.0526
+v1 vs hand_average,20,0.0500,0.7000,-0.2000,0.3750
+v1_run2 vs hand_average,20,0.0500,0.7000,-0.2000,0.3750
+v2 vs hand_average,20,0.2500,0.5000,-0.1468,0.9750
+pat vs shan (people),19,0.5789,0.9474,0.7884,-0.0526
+v1 run 1 vs v1 run 2 (all statements),121,1.0000,1.0000,1.0000,0.0000
+v1 vs v2 prompt (all statements),121,0.1653,0.8678,0.2970,0.5455
