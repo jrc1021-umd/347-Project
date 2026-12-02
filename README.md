@@ -55,9 +55,33 @@ Delete the 2023 score file first, so the whole sample comes from one run. Plug i
 | Dictionary, keyword, and similarity signals | Written, keyword lists need team review |
 | LLM scoring with a local model | Written, needs its first real run |
 | Event dataset with look-ahead tests | Written, tested on synthetic data |
-| Hand-score validation | Not started |
-| Regressions, event analysis, placebo tests | Not started |
-| Out-of-sample test and investment rule | Not started |
+| Hand-score validation | Shan done; Pat pending |
+| Regressions, event analysis, placebo tests | Written, first results Dec 2 |
+| Out-of-sample test and investment rule | Written, first results Dec 2 |
+
+## Run the analysis
+
+```
+python -m src.run_analysis
+```
+
+This runs every step and writes:
+
+- `outputs/summary.md`: every results table in one readable file
+- `outputs/tables/`: each table as a CSV
+- `outputs/figures/`: charts for the slides and report
+
+Each step can also run on its own:
+
+| Command | What it does | Owner |
+| --- | --- | --- |
+| `python -m src.validation` | LLM vs. hand scores, repeat run, reworded prompt | Shan |
+| `python -m src.regressions` | Summary statistics, staged regressions, event comparison, placebo test, robustness | Pat |
+| `python -m src.out_of_sample` | Fit 2011-2020, forecast 2021-2025 | Max |
+| `python -m src.backtest` | SPY tone rule vs. buy and hold | Max |
+| `python -m src.figures` | All charts | Max |
+
+Hand-score files go in `docs/` as `hand_scoring_<name>.csv`, with the score in `scorer_1`. The validation step finds them automatically.
 
 ## Dataset columns
 
